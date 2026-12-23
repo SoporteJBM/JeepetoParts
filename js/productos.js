@@ -60,7 +60,7 @@ const CATALOGO = [
           "jk"
         ],
         "foto": "img/ag_combo_halo_smk.jpg",
-        "agotado": true,
+        "agotado": false,
         "foto2": "img/s2_p13-001.jpg",
         "antes": 384,
         "oferta": true
@@ -100,7 +100,7 @@ const CATALOGO = [
           "jk"
         ],
         "foto": "img/ag_combo_sin_smk.jpg",
-        "agotado": true,
+        "agotado": false,
         "foto2": "img/h2_ag_combo_sin_smk__s2_p13-002.jpg",
         "antes": 358,
         "oferta": true
@@ -125,7 +125,7 @@ const CATALOGO = [
           "jk"
         ],
         "foto": "img/105w.jpg",
-        "agotado": false
+        "agotado": true
       },
       {
         "cat": "Faros delanteros",
@@ -211,7 +211,7 @@ const CATALOGO = [
           "jk"
         ],
         "foto": "img/fd_g15.jpg",
-        "agotado": false
+        "agotado": true
       },
       {
         "cat": "Faros delanteros",
@@ -245,7 +245,7 @@ const CATALOGO = [
           "jk"
         ],
         "foto": "img/fd_90w.jpg",
-        "agotado": false
+        "agotado": true
       },
       {
         "cat": "Faros delanteros",
@@ -315,7 +315,7 @@ const CATALOGO = [
           "jk"
         ],
         "foto": "img/fd_combo_br.jpg",
-        "agotado": false,
+        "agotado": true,
         "foto2": "img/h2_fd_combo_br__s2_p10-002.jpg"
       },
       {
@@ -333,7 +333,7 @@ const CATALOGO = [
           "jk"
         ],
         "foto": "img/fd_combo_w.jpg",
-        "agotado": true,
+        "agotado": false,
         "foto2": "img/s2_p15-002.jpg"
       },
       {
@@ -368,7 +368,7 @@ const CATALOGO = [
           "jk"
         ],
         "foto": "img/fd_rgbkit.jpg",
-        "agotado": false,
+        "agotado": true,
         "foto2": "img/h2_fd_rgbkit__s2_p10-003.jpg"
       },
       {
@@ -386,7 +386,7 @@ const CATALOGO = [
           "jk"
         ],
         "foto": "img/fd_chase.jpg",
-        "agotado": true,
+        "agotado": false,
         "foto2": "img/h2_fd_chasekit__s2_p16-000.jpg"
       },
       {
@@ -499,7 +499,7 @@ const CATALOGO = [
           "jk"
         ],
         "foto": "img/fd_soporte7.jpg",
-        "agotado": false,
+        "agotado": true,
         "foto2": "img/fd_soporte7b.jpg"
       }
     ]
@@ -544,7 +544,7 @@ const CATALOGO = [
           "jt"
         ],
         "foto": "img/fogg1.jpg",
-        "agotado": false,
+        "agotado": true,
         "foto2": "img/s2_p12-000.jpg"
       },
       {
@@ -638,7 +638,7 @@ const CATALOGO = [
           "jk"
         ],
         "foto": "img/fd_al1002.jpg",
-        "agotado": false,
+        "agotado": true,
         "foto2": "img/s2_p11-002.jpg"
       },
       {
@@ -822,7 +822,7 @@ const CATALOGO = [
           "jk"
         ],
         "foto": "img/ag_sl_clr.jpg",
-        "agotado": true,
+        "agotado": false,
         "foto2": "img/fx_4.jpg"
       },
       {
@@ -840,7 +840,7 @@ const CATALOGO = [
           "jk"
         ],
         "foto": "img/ag_sl_smk.jpg",
-        "agotado": true,
+        "agotado": false,
         "foto2": "img/fx_4.jpg"
       },
       {
@@ -858,7 +858,7 @@ const CATALOGO = [
           "jk"
         ],
         "foto": "img/ag_g3_amb.jpg",
-        "agotado": true,
+        "agotado": false,
         "foto2": "img/h2_ag_g3_amb__s2_p14-000.jpg"
       },
       {
@@ -876,7 +876,7 @@ const CATALOGO = [
           "jk"
         ],
         "foto": "img/ag_g3_smk.jpg",
-        "agotado": true,
+        "agotado": false,
         "foto2": "img/h2_ag_g3_smk__s2_p14-000.jpg"
       },
       {
@@ -972,7 +972,7 @@ const CATALOGO = [
           "jk"
         ],
         "foto": "img/p_widow.jpg",
-        "agotado": false
+        "agotado": true
       },
       {
         "cat": "Máscaras / parrillas (a pedido)",
@@ -1040,7 +1040,7 @@ const CATALOGO = [
           "jk"
         ],
         "foto": "img/p_jkg4.jpg",
-        "agotado": false
+        "agotado": true
       },
       {
         "cat": "Máscaras / parrillas (a pedido)",
@@ -1191,7 +1191,7 @@ const CATALOGO = [
           "jk"
         ],
         "foto": "img/combo3_smk.jpg",
-        "agotado": true,
+        "agotado": false,
         "foto2": "img/s2_p14-003.jpg"
       },
       {
@@ -1279,7 +1279,7 @@ const CATALOGO = [
           "jk"
         ],
         "foto": "img/tl_def_clr.jpg",
-        "agotado": true,
+        "agotado": false,
         "foto2": "img/h2_tl_def_clr__s2_p15-000.jpg"
       },
       {
@@ -1493,7 +1493,7 @@ const CATALOGO = [
           "jt"
         ],
         "foto": "img/tl_infinity.jpg",
-        "agotado": true
+        "agotado": false
       },
       {
         "cat": "Stops traseros LED",
@@ -1696,7 +1696,7 @@ const CATALOGO = [
           "jl"
         ],
         "foto": "img/typhoon.jpg",
-        "agotado": false
+        "agotado": true
       },
       {
         "cat": "Luz para la llanta de repuesto",
@@ -2040,7 +2040,7 @@ const CATALOGO = [
           "uni"
         ],
         "foto": "img/bar52.jpg",
-        "agotado": false,
+        "agotado": true,
         "foto2": "img/bar52b.jpg"
       },
       {
@@ -2058,7 +2058,7 @@ const CATALOGO = [
           "uni"
         ],
         "foto": "img/rl_ext.jpg",
-        "agotado": false
+        "agotado": true
       },
       {
         "cat": "Luces auxiliares (uso fuera de carretera)",
@@ -2138,7 +2138,7 @@ const CATALOGO = [
           "jl"
         ],
         "foto": "img/latch.jpg",
-        "agotado": false
+        "agotado": true
       },
       {
         "cat": "Accesorios",
@@ -2189,7 +2189,7 @@ const CATALOGO = [
           "uni"
         ],
         "foto": "img/canbus.jpg",
-        "agotado": false
+        "agotado": true
       },
       {
         "cat": "Accesorios",
@@ -2390,7 +2390,7 @@ const CATALOGO = [
         ],
         "foto": "img/il_celestial.jpg",
         "foto2": "img/il_celestial2.jpg",
-        "agotado": true
+        "agotado": false
       },
       {
         "cat": "Otros autos",
