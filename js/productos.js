@@ -2271,6 +2271,21 @@ const CATALOGO = [
     "productos": [
       {
         "cat": "Otros autos",
+        "nombre": "Módulo CarPlay y Android Auto inalámbrico (Car Tech)",
+        "compatible": "Jeep Cherokee 2014-2016 con pantalla Uconnect 8.4\". Grand Cherokee y Wrangler con Uconnect 8.4\": a pedido, consultar",
+        "descripcion": "Agrega Apple CarPlay y Android Auto inalámbricos a la pantalla de fábrica. Siguen funcionando los controles del timón y la cámara de retroceso. Probado e instalado por nosotros en una Cherokee Trailhawk 2016. Para Grand Cherokee y Wrangler, escríbenos con el año y una foto de tu pantalla antes de pedir. Instalación aparte. Imagen referencial.",
+        "ventajas": [
+          "Sin cables",
+          "Mantiene la pantalla y los controles originales"
+        ],
+        "codigo": "CT-CARPLAY-UC84",
+        "precio": 2600,
+        "modelos": [],
+        "foto": "img/carplay_kl.jpg",
+        "agotado": false
+      },
+      {
+        "cat": "Otros autos",
         "nombre": "Decodificador anti-parpadeo H7 (pack x2)",
         "compatible": "Universal: autos con focos LED H7",
         "descripcion": "Dos decodificadores para focos LED H7. Evitan que los focos LED parpadeen o que salga error de foco quemado en el tablero.",
