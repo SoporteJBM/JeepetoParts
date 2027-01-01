@@ -2279,7 +2279,7 @@ const CATALOGO = [
           "Mantiene la pantalla y los controles originales"
         ],
         "codigo": "CT-CARPLAY-UC84",
-        "precio": 2600,
+        "precio": 2950,
         "modelos": [],
         "foto": "img/carplay_kl.jpg",
         "foto2": "img/carplay_kl2.jpg",
