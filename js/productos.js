@@ -2282,6 +2282,7 @@ const CATALOGO = [
         "precio": 2600,
         "modelos": [],
         "foto": "img/carplay_kl.jpg",
+        "foto2": "img/carplay_kl2.jpg",
         "agotado": false
       },
       {
